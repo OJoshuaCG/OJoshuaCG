@@ -182,8 +182,27 @@
     },
     "projects": {
       "title": { "es": "Proyectos", "en": "Projects" },
-      "subtitle": { "es": "Dos proyectos en desarrollo, plantillas backend y landings turísticas de práctica", "en": "Two projects in development, backend templates and tourism landing pages built as practice" },
+      "subtitle": { "es": "Tres proyectos en desarrollo, plantillas backend y landings turísticas de práctica", "en": "Three projects in development, backend templates and tourism landing pages built as practice" },
       "items": [
+        {
+          "id": "datum",
+          "kind": { "es": "Proyecto", "en": "Project" },
+          "title": "Datum",
+          "description": {
+            "es": "Plano de control para servidores MySQL, MariaDB y PostgreSQL: administra bases, usuarios y permisos, y versiona la estructura de muchas bases a la vez, con doble aprobación para lo delicado y un registro de todo. Mira su presentación o explora el código.",
+            "en": "Control plane for MySQL, MariaDB and PostgreSQL servers: manages databases, users and permissions, and versions the structure of many databases at once, with double approval for risky changes and a record of everything. See its project page or explore the code."
+          },
+          "thumbnail": "./assets/images/projects/datum-thumb.webp",
+          "demo": "https://ojoshuacg.github.io/datum/",
+          "code": "https://github.com/OJoshuaCG/datum",
+          "tags": [
+            "Python",
+            "FastAPI",
+            "React",
+            "MySQL",
+            "PostgreSQL"
+          ]
+        },
         {
           "id": "compass",
           "kind": { "es": "Proyecto", "en": "Project" },
